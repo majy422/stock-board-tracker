@@ -1,0 +1,519 @@
+{
+  "update_time": "2026-12-08 01:26:15",
+  "zt_stocks": [
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "price": 6.86,
+      "change_pct": 9.935897827148438,
+      "amount": 16868054.0,
+      "turnover": 0.47991618514060974,
+      "industry": "酒店餐饮",
+      "reason": "5/3",
+      "continuous": 2,
+      "first_time": "092500",
+      "seal_amount": 226591974.0
+    },
+    {
+      "code": "603838",
+      "name": "四通股份",
+      "price": 15.57,
+      "change_pct": 10.035335540771484,
+      "amount": 4256838.0,
+      "turnover": 0.085433229804039,
+      "industry": "家居用品",
+      "reason": "3/3",
+      "continuous": 3,
+      "first_time": "092500",
+      "seal_amount": 619538085.0
+    },
+    {
+      "code": "600255",
+      "name": "鑫科材料",
+      "price": 2.84,
+      "change_pct": 10.077519416809082,
+      "amount": 14419390.0,
+      "turnover": 0.28110945224761963,
+      "industry": "金属新材",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "092502",
+      "seal_amount": 465305742.0
+    }
+  ],
+  "industry_flow": [
+    {
+      "name": "综合Ⅲ",
+      "code": "BK1627",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 0.0
+    },
+    {
+      "name": "稀土",
+      "code": "BK1626",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 2.0
+    },
+    {
+      "name": "钨",
+      "code": "BK1625",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 54.0
+    },
+    {
+      "name": "其他小金属",
+      "code": "BK1624",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 22.0
+    },
+    {
+      "name": "钼",
+      "code": "BK1623",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 33.0
+    },
+    {
+      "name": "镍",
+      "code": "BK1622",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 10.0
+    },
+    {
+      "name": "锂",
+      "code": "BK1621",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 33.0
+    },
+    {
+      "name": "钴",
+      "code": "BK1620",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 5.0
+    },
+    {
+      "name": "其他金属新材料",
+      "code": "BK1619",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 62.0
+    },
+    {
+      "name": "磁性材料",
+      "code": "BK1618",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 10.0
+    },
+    {
+      "name": "黄金",
+      "code": "BK1617",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 63.0
+    },
+    {
+      "name": "白银",
+      "code": "BK1616",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -18.0
+    },
+    {
+      "name": "铜",
+      "code": "BK1615",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 37.0
+    },
+    {
+      "name": "铅锌",
+      "code": "BK1614",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -35.0
+    },
+    {
+      "name": "铝",
+      "code": "BK1613",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 11.0
+    },
+    {
+      "name": "农商行Ⅲ",
+      "code": "BK1612",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 5.0
+    },
+    {
+      "name": "国有大型银行Ⅲ",
+      "code": "BK1611",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -14.0
+    },
+    {
+      "name": "股份制银行Ⅲ",
+      "code": "BK1610",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 6.0
+    },
+    {
+      "name": "城商行Ⅲ",
+      "code": "BK1609",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 6.0
+    },
+    {
+      "name": "中药Ⅲ",
+      "code": "BK1608",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -4.0
+    }
+  ],
+  "concept_flow": [
+    {
+      "name": "智算中心（AIDC）",
+      "code": "BK1794",
+      "net_inflow": 0.0,
+      "change_pct": -20.0
+    },
+    {
+      "name": "物理AI",
+      "code": "BK1793",
+      "net_inflow": 0.0,
+      "change_pct": 11.0
+    },
+    {
+      "name": "算力租赁",
+      "code": "BK1792",
+      "net_inflow": 0.0,
+      "change_pct": -16.0
+    },
+    {
+      "name": "金属铜",
+      "code": "BK1791",
+      "net_inflow": 0.0,
+      "change_pct": 26.0
+    },
+    {
+      "name": "金属回收",
+      "code": "BK1790",
+      "net_inflow": 0.0,
+      "change_pct": 20.0
+    },
+    {
+      "name": "金属铅",
+      "code": "BK1789",
+      "net_inflow": 0.0,
+      "change_pct": 10.0
+    },
+    {
+      "name": "金属锌",
+      "code": "BK1788",
+      "net_inflow": 0.0,
+      "change_pct": 11.0
+    },
+    {
+      "name": "金属钴",
+      "code": "BK1787",
+      "net_inflow": 0.0,
+      "change_pct": 16.0
+    },
+    {
+      "name": "广东自贸区",
+      "code": "BK1786",
+      "net_inflow": 0.0,
+      "change_pct": 9.0
+    },
+    {
+      "name": "福建自贸区",
+      "code": "BK1785",
+      "net_inflow": 0.0,
+      "change_pct": 15.0
+    },
+    {
+      "name": "中韩自贸区",
+      "code": "BK1784",
+      "net_inflow": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "name": "汽车电子",
+      "code": "BK1783",
+      "net_inflow": 0.0,
+      "change_pct": -8.0
+    },
+    {
+      "name": "禽流感",
+      "code": "BK1782",
+      "net_inflow": 0.0,
+      "change_pct": -2.0
+    },
+    {
+      "name": "华为鲲鹏",
+      "code": "BK1781",
+      "net_inflow": 0.0,
+      "change_pct": -65.0
+    },
+    {
+      "name": "两轮车",
+      "code": "BK1780",
+      "net_inflow": 0.0,
+      "change_pct": -14.0
+    },
+    {
+      "name": "柔性直流输电",
+      "code": "BK1779",
+      "net_inflow": 0.0,
+      "change_pct": 9.0
+    },
+    {
+      "name": "硅能源",
+      "code": "BK1778",
+      "net_inflow": 0.0,
+      "change_pct": -6.0
+    },
+    {
+      "name": "MCU芯片",
+      "code": "BK1777",
+      "net_inflow": 0.0,
+      "change_pct": -22.0
+    },
+    {
+      "name": "黑龙江自贸区",
+      "code": "BK1776",
+      "net_inflow": 0.0,
+      "change_pct": -7.0
+    },
+    {
+      "name": "民营医院",
+      "code": "BK1775",
+      "net_inflow": 0.0,
+      "change_pct": -20.0
+    }
+  ],
+  "sector_volume": [
+    {
+      "name": "餐饮",
+      "volume": 18375899.0,
+      "change_pct": 379.0,
+      "turnover": 14.0
+    },
+    {
+      "name": "涂料",
+      "volume": 4999296.0,
+      "change_pct": 302.0,
+      "turnover": 2.0
+    },
+    {
+      "name": "酒店餐饮",
+      "volume": 28449270.0,
+      "change_pct": 261.0,
+      "turnover": 7.0
+    },
+    {
+      "name": "酒店",
+      "volume": 10073371.0,
+      "change_pct": 182.0,
+      "turnover": 3.0
+    },
+    {
+      "name": "教育运营及其他",
+      "volume": 1474200.0,
+      "change_pct": 174.0,
+      "turnover": 3.0
+    },
+    {
+      "name": "其他酒类",
+      "volume": 100610704.0,
+      "change_pct": 147.0,
+      "turnover": 11.0
+    },
+    {
+      "name": "人工景区",
+      "volume": 4380632.0,
+      "change_pct": 127.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "自然景区",
+      "volume": 53593385.0,
+      "change_pct": 124.0,
+      "turnover": 11.0
+    },
+    {
+      "name": "旅游及景区",
+      "volume": 60628774.0,
+      "change_pct": 122.0,
+      "turnover": 4.0
+    },
+    {
+      "name": "冰洗",
+      "volume": 72196697.0,
+      "change_pct": 120.0,
+      "turnover": 11.0
+    },
+    {
+      "name": "旅游综合",
+      "volume": 2654757.0,
+      "change_pct": 116.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "非白酒",
+      "volume": 111072913.0,
+      "change_pct": 96.0,
+      "turnover": 6.0
+    },
+    {
+      "name": "燃料电池",
+      "volume": 209428.0,
+      "change_pct": 95.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "百货",
+      "volume": 63836265.0,
+      "change_pct": 91.0,
+      "turnover": 7.0
+    },
+    {
+      "name": "超市",
+      "volume": 36951378.0,
+      "change_pct": 91.0,
+      "turnover": 3.0
+    },
+    {
+      "name": "白色家电",
+      "volume": 105869714.0,
+      "change_pct": 84.0,
+      "turnover": 5.0
+    },
+    {
+      "name": "电商服务",
+      "volume": 10613746.0,
+      "change_pct": 82.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "资产管理",
+      "volume": 937271.0,
+      "change_pct": 71.0,
+      "turnover": 0.0
+    },
+    {
+      "name": "零食",
+      "volume": 16899981.0,
+      "change_pct": 70.0,
+      "turnover": 6.0
+    },
+    {
+      "name": "水泥制品",
+      "volume": 2731903.0,
+      "change_pct": 70.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "其他农产品加工",
+      "volume": 139699145.0,
+      "change_pct": 70.0,
+      "turnover": 26.0
+    },
+    {
+      "name": "旅游零售Ⅲ",
+      "volume": 14623950.0,
+      "change_pct": 69.0,
+      "turnover": 2.0
+    },
+    {
+      "name": "旅游零售Ⅱ",
+      "volume": 14623950.0,
+      "change_pct": 69.0,
+      "turnover": 2.0
+    },
+    {
+      "name": "动物保健Ⅲ",
+      "volume": 6608092.0,
+      "change_pct": 68.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "动物保健Ⅱ",
+      "volume": 6608092.0,
+      "change_pct": 68.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "黄金",
+      "volume": 63209151.0,
+      "change_pct": 63.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "其他金属新材料",
+      "volume": 24088050.0,
+      "change_pct": 62.0,
+      "turnover": 7.0
+    },
+    {
+      "name": "激光设备",
+      "volume": 48553711.0,
+      "change_pct": 61.0,
+      "turnover": 2.0
+    },
+    {
+      "name": "烘焙食品",
+      "volume": 5294766.0,
+      "change_pct": 60.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "人力资源服务",
+      "volume": 6011910.0,
+      "change_pct": 58.0,
+      "turnover": 2.0
+    }
+  ],
+  "market": {},
+  "summary": {
+    "date": "2026-12-08",
+    "total_zt": 3,
+    "key_points": [
+      "🔥 涨停股集中板块：酒店餐饮(1只)、家居用品(1只)、金属新材(1只)",
+      "🎯 概念板块涨幅前三：金属铜(+26.00%)、金属回收(+20.00%)、金属钴(+16.00%)"
+    ]
+  }
+}

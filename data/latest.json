@@ -1,1547 +1,519 @@
 {
-  "update_time": "2026-12-03 14:36:55",
+  "update_time": "2026-12-08 01:26:15",
   "zt_stocks": [
     {
-      "code": "000158",
-      "name": "常山北明",
-      "price": 22.36,
-      "change_pct": 9.985243797302246,
-      "amount": 6443822336.0,
-      "turnover": 18.173873901367188,
-      "industry": "IT服务Ⅱ",
-      "reason": "12/7",
-      "continuous": 6,
-      "first_time": "092500",
-      "seal_amount": 668181062.0
-    },
-    {
-      "code": "002037",
-      "name": "保利联合",
-      "price": 8.24,
-      "change_pct": 10.013350486755371,
-      "amount": 46238966.0,
-      "turnover": 1.1596850156784058,
-      "industry": "化学制品",
-      "reason": "4/2",
-      "continuous": 1,
-      "first_time": "092500",
-      "seal_amount": 133739114.0
-    },
-    {
-      "code": "002226",
-      "name": "江南化工",
-      "price": 6.78,
-      "change_pct": 10.064934730529785,
-      "amount": 109417891.0,
-      "turnover": 0.6092423796653748,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "092500",
-      "seal_amount": 893209865.0
-    },
-    {
-      "code": "002246",
-      "name": "北化股份",
-      "price": 24.74,
-      "change_pct": 10.004446983337402,
-      "amount": 75833048.0,
-      "turnover": 0.5582888722419739,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "092500",
-      "seal_amount": 588136598.0
-    },
-    {
-      "code": "600378",
-      "name": "昊华科技",
-      "price": 35.22,
-      "change_pct": 9.993753433227539,
-      "amount": 311127136.0,
-      "turnover": 0.8236160278320312,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "092501",
-      "seal_amount": 465917631.0
-    },
-    {
-      "code": "603206",
-      "name": "嘉环科技",
-      "price": 18.47,
-      "change_pct": 10.005955696105957,
-      "amount": 75671590.0,
-      "turnover": 1.3423985242843628,
-      "industry": "通信设备",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "092502",
-      "seal_amount": 126899982.0
-    },
-    {
-      "code": "000536",
-      "name": "华映科技",
-      "price": 3.61,
-      "change_pct": 10.060976028442383,
-      "amount": 299642688.0,
-      "turnover": 3.0095338821411133,
-      "industry": "光学光电子",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "093000",
-      "seal_amount": 177395710.0
-    },
-    {
-      "code": "002096",
-      "name": "易普力",
-      "price": 9.41,
-      "change_pct": 10.058479309082031,
-      "amount": 75571054.0,
-      "turnover": 0.6478598713874817,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093000",
-      "seal_amount": 39937677.0
-    },
-    {
-      "code": "600500",
-      "name": "中化国际",
-      "price": 4.32,
-      "change_pct": 9.923664093017578,
-      "amount": 168316066.0,
-      "turnover": 1.0955126285552979,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093009",
-      "seal_amount": 107210520.0
-    },
-    {
-      "code": "605289",
-      "name": "罗曼股份",
-      "price": 60.56,
-      "change_pct": 10.009082794189453,
-      "amount": 55649246.0,
-      "turnover": 0.615068256855011,
-      "industry": "专业工程",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093029",
-      "seal_amount": 116390264.0
-    },
-    {
-      "code": "600579",
-      "name": "中化装备",
+      "code": "000721",
+      "name": "西安饮食",
       "price": 6.86,
       "change_pct": 9.935897827148438,
-      "amount": 108756029.0,
-      "turnover": 3.2388272285461426,
-      "industry": "专用设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093037",
-      "seal_amount": 12118190.0
-    },
-    {
-      "code": "603232",
-      "name": "格尔软件",
-      "price": 17.61,
-      "change_pct": 9.993753433227539,
-      "amount": 197467384.0,
-      "turnover": 4.931326866149902,
-      "industry": "软件开发",
-      "reason": "4/3",
-      "continuous": 2,
-      "first_time": "093050",
-      "seal_amount": 72322509.0
-    },
-    {
-      "code": "301212",
-      "name": "联盛化学",
-      "price": 22.58,
-      "change_pct": 19.978744506835938,
-      "amount": 48208831.0,
-      "turnover": 2.343778133392334,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093100",
-      "seal_amount": 21225200.0
-    },
-    {
-      "code": "002065",
-      "name": "东华软件",
-      "price": 7.38,
-      "change_pct": 9.98509693145752,
-      "amount": 612818176.0,
-      "turnover": 2.886489152908325,
-      "industry": "IT服务Ⅱ",
+      "amount": 16868054.0,
+      "turnover": 0.47991618514060974,
+      "industry": "酒店餐饮",
       "reason": "5/3",
       "continuous": 2,
-      "first_time": "093121",
-      "seal_amount": 175445478.0
+      "first_time": "092500",
+      "seal_amount": 226591974.0
     },
     {
-      "code": "600470",
-      "name": "六国化工",
-      "price": 4.76,
-      "change_pct": 9.930715560913086,
-      "amount": 123765511.0,
-      "turnover": 5.04164457321167,
-      "industry": "农用化工",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093135",
-      "seal_amount": 23274367.0
-    },
-    {
-      "code": "002767",
-      "name": "先锋电子",
-      "price": 16.42,
-      "change_pct": 9.97990608215332,
-      "amount": 195669308.0,
-      "turnover": 9.249903678894043,
-      "industry": "通用设备",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "093151",
-      "seal_amount": 335266844.0
-    },
-    {
-      "code": "002232",
-      "name": "启明信息",
-      "price": 14.23,
-      "change_pct": 9.969088554382324,
-      "amount": 161646635.0,
-      "turnover": 2.8247156143188477,
-      "industry": "IT服务Ⅱ",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093206",
-      "seal_amount": 34462683.0
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "price": 12.6,
-      "change_pct": 10.043667793273926,
-      "amount": 1268624480.0,
-      "turnover": 15.674060821533203,
-      "industry": "IT服务Ⅱ",
-      "reason": "10/7",
-      "continuous": 2,
-      "first_time": "093221",
-      "seal_amount": 245931210.0
-    },
-    {
-      "code": "603169",
-      "name": "兰石重装",
-      "price": 5.18,
-      "change_pct": 9.978768348693848,
-      "amount": 83666820.0,
-      "turnover": 1.270856261253357,
-      "industry": "专用设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093410",
-      "seal_amount": 54378894.0
-    },
-    {
-      "code": "001223",
-      "name": "欧克科技",
-      "price": 33.53,
-      "change_pct": 10.006562232971191,
-      "amount": 99508722.0,
-      "turnover": 4.337945938110352,
-      "industry": "自动化设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093421",
-      "seal_amount": 30381533.0
-    },
-    {
-      "code": "600560",
-      "name": "金自天正",
-      "price": 11.08,
-      "change_pct": 10.029790878295898,
-      "amount": 57532985.0,
-      "turnover": 2.359743356704712,
-      "industry": "专用设备",
-      "reason": "4/2",
-      "continuous": 1,
-      "first_time": "093446",
-      "seal_amount": 40044671.0
-    },
-    {
-      "code": "300641",
-      "name": "正丹股份",
-      "price": 13.42,
-      "change_pct": 20.035778045654297,
-      "amount": 249896067.0,
-      "turnover": 3.6497859954833984,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093718",
-      "seal_amount": 97835436.0
-    },
-    {
-      "code": "002131",
-      "name": "利欧股份",
-      "price": 4.4,
-      "change_pct": 10.0,
-      "amount": 2603199392.0,
-      "turnover": 10.222809791564941,
-      "industry": "通用设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093733",
-      "seal_amount": 320161600.0
-    },
-    {
-      "code": "002383",
-      "name": "合众思壮",
-      "price": 6.78,
-      "change_pct": 10.064934730529785,
-      "amount": 102744629.0,
-      "turnover": 2.081258773803711,
-      "industry": "军工电子",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "093733",
-      "seal_amount": 28815935.0
-    },
-    {
-      "code": "002265",
-      "name": "建设工业",
-      "price": 23.91,
-      "change_pct": 9.981600761413574,
-      "amount": 1446682368.0,
-      "turnover": 5.972108364105225,
-      "industry": "汽车零部件",
-      "reason": "3/2",
-      "continuous": 1,
-      "first_time": "093739",
-      "seal_amount": 30690732.0
-    },
-    {
-      "code": "002046",
-      "name": "国机精工",
-      "price": 38.94,
-      "change_pct": 10.0,
-      "amount": 501785232.0,
-      "turnover": 2.4708468914031982,
-      "industry": "通用设备",
-      "reason": "5/3",
-      "continuous": 1,
-      "first_time": "093903",
-      "seal_amount": 80790103.0
-    },
-    {
-      "code": "603977",
-      "name": "国泰集团",
-      "price": 10.36,
-      "change_pct": 9.978768348693848,
-      "amount": 387122128.0,
-      "turnover": 6.135149955749512,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094035",
-      "seal_amount": 11742024.0
-    },
-    {
-      "code": "002058",
-      "name": "紫竹高科",
-      "price": 21.45,
-      "change_pct": 10.0,
-      "amount": 242899783.0,
-      "turnover": 8.11185073852539,
-      "industry": "电池",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094039",
-      "seal_amount": 84416432.0
-    },
-    {
-      "code": "603738",
-      "name": "泰晶科技",
-      "price": 25.98,
-      "change_pct": 9.991532325744629,
-      "amount": 403962368.0,
-      "turnover": 4.134119987487793,
-      "industry": "电子元件",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094330",
-      "seal_amount": 73353828.0
-    },
-    {
-      "code": "600212",
-      "name": "绿能慧充",
-      "price": 4.25,
-      "change_pct": 10.10362720489502,
-      "amount": 35779222.0,
-      "turnover": 1.261055827140808,
-      "industry": "其他电源设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094421",
-      "seal_amount": 36640100.0
-    },
-    {
-      "code": "000668",
-      "name": "荣丰控股",
-      "price": 14.08,
-      "change_pct": 10.0,
-      "amount": 40554152.0,
-      "turnover": 2.0476438999176025,
-      "industry": "房地产开发",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094433",
-      "seal_amount": 56641024.0
-    },
-    {
-      "code": "920304",
-      "name": "迪尔化工",
-      "price": 10.08,
-      "change_pct": 29.89690589904785,
-      "amount": 117560123.0,
-      "turnover": 8.941534996032715,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094556",
-      "seal_amount": 18550969.0
-    },
-    {
-      "code": "001322",
-      "name": "箭牌家居",
-      "price": 5.95,
-      "change_pct": 9.981515884399414,
-      "amount": 19402757.0,
-      "turnover": 0.4222440719604492,
+      "code": "603838",
+      "name": "四通股份",
+      "price": 15.57,
+      "change_pct": 10.035335540771484,
+      "amount": 4256838.0,
+      "turnover": 0.085433229804039,
       "industry": "家居用品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094636",
-      "seal_amount": 17826200.0
-    },
-    {
-      "code": "000564",
-      "name": "供销大集",
-      "price": 1.42,
-      "change_pct": 10.077519416809082,
-      "amount": 841528032.0,
-      "turnover": 4.010985374450684,
-      "industry": "一般零售",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094730",
-      "seal_amount": 58090274.0
-    },
-    {
-      "code": "002152",
-      "name": "广电运通",
-      "price": 9.94,
-      "change_pct": 9.955751419067383,
-      "amount": 1210988016.0,
-      "turnover": 5.0082573890686035,
-      "industry": "计算机设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "094827",
-      "seal_amount": 26535068.0
-    },
-    {
-      "code": "002783",
-      "name": "凯龙股份",
-      "price": 7.46,
-      "change_pct": 10.029498100280762,
-      "amount": 149558337.0,
-      "turnover": 4.4849348068237305,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "095221",
-      "seal_amount": 46535853.0
-    },
-    {
-      "code": "603583",
-      "name": "捷昌驱动",
-      "price": 30.64,
-      "change_pct": 10.017952919006348,
-      "amount": 727250256.0,
-      "turnover": 6.340198516845703,
-      "industry": "自动化设备",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "095253",
-      "seal_amount": 91570704.0
-    },
-    {
-      "code": "603227",
-      "name": "雪峰科技",
-      "price": 7.13,
-      "change_pct": 10.030863761901855,
-      "amount": 172625129.0,
-      "turnover": 2.3360490798950195,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "095417",
-      "seal_amount": 40700892.0
-    },
-    {
-      "code": "003042",
-      "name": "中农联合",
-      "price": 12.68,
-      "change_pct": 9.973980903625488,
-      "amount": 122749851.0,
-      "turnover": 6.979123115539551,
-      "industry": "农用化工",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "095539",
-      "seal_amount": 14293149.0
-    },
-    {
-      "code": "600328",
-      "name": "中盐化工",
-      "price": 5.4,
-      "change_pct": 9.979633331298828,
-      "amount": 284043312.0,
-      "turnover": 3.668911933898926,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "095549",
-      "seal_amount": 16480800.0
-    },
-    {
-      "code": "600722",
-      "name": "金牛化工",
-      "price": 15.79,
-      "change_pct": 10.034843444824219,
-      "amount": 1610089440.0,
-      "turnover": 15.561820030212402,
-      "industry": "化学制品",
-      "reason": "8/4",
-      "continuous": 1,
-      "first_time": "095625",
-      "seal_amount": 112994819.0
-    },
-    {
-      "code": "301518",
-      "name": "长华化学",
-      "price": 22.44,
-      "change_pct": 20.0,
-      "amount": 154588987.0,
-      "turnover": 12.363765716552734,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "095627",
-      "seal_amount": 50599956.0
-    },
-    {
-      "code": "000525",
-      "name": "红太阳",
-      "price": 5.7,
-      "change_pct": 10.038609504699707,
-      "amount": 839259120.0,
-      "turnover": 13.822775840759277,
-      "industry": "农用化工",
       "reason": "3/3",
       "continuous": 3,
-      "first_time": "095721",
-      "seal_amount": 80005855.0
+      "first_time": "092500",
+      "seal_amount": 619538085.0
     },
     {
-      "code": "601678",
-      "name": "滨化股份",
-      "price": 4.64,
-      "change_pct": 9.952607154846191,
-      "amount": 526313216.0,
-      "turnover": 5.7086076736450195,
-      "industry": "化学制品",
+      "code": "600255",
+      "name": "鑫科材料",
+      "price": 2.84,
+      "change_pct": 10.077519416809082,
+      "amount": 14419390.0,
+      "turnover": 0.28110945224761963,
+      "industry": "金属新材",
       "reason": "1/1",
       "continuous": 1,
-      "first_time": "095906",
-      "seal_amount": 67188995.0
-    },
-    {
-      "code": "002069",
-      "name": "獐子岛",
-      "price": 3.74,
-      "change_pct": 10.0,
-      "amount": 186435120.0,
-      "turnover": 7.272821426391602,
-      "industry": "渔业",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "100151",
-      "seal_amount": 33096681.0
-    },
-    {
-      "code": "000691",
-      "name": "亚太实业",
-      "price": 6.67,
-      "change_pct": 10.066006660461426,
-      "amount": 103187052.0,
-      "turnover": 4.915767192840576,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "100439",
-      "seal_amount": 26479900.0
-    },
-    {
-      "code": "002909",
-      "name": "集泰股份",
-      "price": 5.82,
-      "change_pct": 10.018903732299805,
-      "amount": 94410442.0,
-      "turnover": 4.480857849121094,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "100530",
-      "seal_amount": 80369544.0
-    },
-    {
-      "code": "605198",
-      "name": "安德利",
-      "price": 48.15,
-      "change_pct": 10.006854057312012,
-      "amount": 76702499.0,
-      "turnover": 0.6021398305892944,
-      "industry": "农产品加工",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "100853",
-      "seal_amount": 73529961.0
-    },
-    {
-      "code": "001308",
-      "name": "康冠科技",
-      "price": 21.59,
-      "change_pct": 9.98471736907959,
-      "amount": 258008683.0,
-      "turnover": 2.3189609050750732,
-      "industry": "光学光电子",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "101630",
-      "seal_amount": 4261866.0
-    },
-    {
-      "code": "003017",
-      "name": "大洋生物",
-      "price": 20.31,
-      "change_pct": 10.021668434143066,
-      "amount": 147735210.0,
-      "turnover": 8.872859954833984,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "101739",
-      "seal_amount": 13075984.0
-    },
-    {
-      "code": "002549",
-      "name": "凯美特气",
-      "price": 12.6,
-      "change_pct": 10.043667793273926,
-      "amount": 854523392.0,
-      "turnover": 10.30875301361084,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "101833",
-      "seal_amount": 97898484.0
-    },
-    {
-      "code": "002971",
-      "name": "和远气体",
-      "price": 37.27,
-      "change_pct": 10.005903244018555,
-      "amount": 591902160.0,
-      "turnover": 10.388585090637207,
-      "industry": "化学制品",
-      "reason": "5/3",
-      "continuous": 1,
-      "first_time": "101900",
-      "seal_amount": 33422617.0
-    },
-    {
-      "code": "002407",
-      "name": "多氟多",
-      "price": 23.74,
-      "change_pct": 10.009267807006836,
-      "amount": 2794144656.0,
-      "turnover": 11.39999008178711,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "102448",
-      "seal_amount": 224108662.0
-    },
-    {
-      "code": "002915",
-      "name": "中欣氟材",
-      "price": 14.92,
-      "change_pct": 10.029498100280762,
-      "amount": 351370208.0,
-      "turnover": 8.038772583007812,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "102630",
-      "seal_amount": 23155869.0
-    },
-    {
-      "code": "002809",
-      "name": "红墙股份",
-      "price": 7.18,
-      "change_pct": 9.954058647155762,
-      "amount": 186415406.0,
-      "turnover": 15.73134708404541,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "102918",
-      "seal_amount": 14752889.0
-    },
-    {
-      "code": "003002",
-      "name": "壶化股份",
-      "price": 14.04,
-      "change_pct": 10.031347274780273,
-      "amount": 267042551.0,
-      "turnover": 10.775635719299316,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "103748",
-      "seal_amount": 27231913.0
-    },
-    {
-      "code": "001255",
-      "name": "博菲电气",
-      "price": 23.19,
-      "change_pct": 10.009488105773926,
-      "amount": 44554377.0,
-      "turnover": 2.5735106468200684,
-      "industry": "塑料制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "104006",
-      "seal_amount": 30290082.0
-    },
-    {
-      "code": "603823",
-      "name": "百合花",
-      "price": 33.12,
-      "change_pct": 9.996678352355957,
-      "amount": 1023569344.0,
-      "turnover": 7.671159267425537,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "104236",
-      "seal_amount": 23782478.0
-    },
-    {
-      "code": "003007",
-      "name": "直真科技",
-      "price": 40.7,
-      "change_pct": 10.0,
-      "amount": 739623088.0,
-      "turnover": 20.729717254638672,
-      "industry": "软件开发",
-      "reason": "5/3",
-      "continuous": 2,
-      "first_time": "104718",
-      "seal_amount": 14127946.0
-    },
-    {
-      "code": "000062",
-      "name": "深圳华强",
-      "price": 26.09,
-      "change_pct": 9.991568565368652,
-      "amount": 3315306752.0,
-      "turnover": 12.65375804901123,
-      "industry": "其他电源设备",
-      "reason": "5/4",
-      "continuous": 2,
-      "first_time": "105809",
-      "seal_amount": 177653097.0
-    },
-    {
-      "code": "001358",
-      "name": "兴欣新材",
-      "price": 33.06,
-      "change_pct": 10.01663875579834,
-      "amount": 433722752.0,
-      "turnover": 27.444547653198242,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "111024",
-      "seal_amount": 109433691.0
-    },
-    {
-      "code": "301311",
-      "name": "昆船智能",
-      "price": 18.48,
-      "change_pct": 20.0,
-      "amount": 431145792.0,
-      "turnover": 10.534416198730469,
-      "industry": "通用设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "111233",
-      "seal_amount": 56001810.0
-    },
-    {
-      "code": "002316",
-      "name": "亚联发展",
-      "price": 4.22,
-      "change_pct": 9.895833969116211,
-      "amount": 228423098.0,
-      "turnover": 16.531572341918945,
-      "industry": "综合Ⅱ",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "111515",
-      "seal_amount": 6961312.0
-    },
-    {
-      "code": "301208",
-      "name": "中亦科技",
-      "price": 32.11,
-      "change_pct": 19.992525100708008,
-      "amount": 258486879.0,
-      "turnover": 12.774250984191895,
-      "industry": "IT服务Ⅱ",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "111827",
-      "seal_amount": 4623197.0
-    },
-    {
-      "code": "000555",
-      "name": "神州信息",
-      "price": 10.73,
-      "change_pct": 10.051281929016113,
-      "amount": 421373616.0,
-      "turnover": 4.249955654144287,
-      "industry": "IT服务Ⅱ",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "112327",
-      "seal_amount": 104702159.0
-    },
-    {
-      "code": "000788",
-      "name": "北大医药",
-      "price": 5.13,
-      "change_pct": 10.085836410522461,
-      "amount": 172057659.0,
-      "turnover": 5.810556888580322,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "130003",
-      "seal_amount": 8222379.0
-    },
-    {
-      "code": "002268",
-      "name": "电科网安",
-      "price": 15.37,
-      "change_pct": 10.021474838256836,
-      "amount": 524022400.0,
-      "turnover": 4.20758056640625,
-      "industry": "计算机设备",
-      "reason": "4/2",
-      "continuous": 1,
-      "first_time": "130012",
-      "seal_amount": 26133611.0
-    },
-    {
-      "code": "003029",
-      "name": "吉大正元",
-      "price": 20.49,
-      "change_pct": 9.98389720916748,
-      "amount": 661248272.0,
-      "turnover": 19.446725845336914,
-      "industry": "软件开发",
-      "reason": "4/3",
-      "continuous": 1,
-      "first_time": "130021",
-      "seal_amount": 30413450.0
-    },
-    {
-      "code": "002076",
-      "name": "星光股份",
-      "price": 2.34,
-      "change_pct": 9.85915470123291,
-      "amount": 686548576.0,
-      "turnover": 29.950584411621094,
-      "industry": "照明设备",
-      "reason": "3/2",
-      "continuous": 1,
-      "first_time": "130027",
-      "seal_amount": 23896782.0
-    },
-    {
-      "code": "300520",
-      "name": "科大国创",
-      "price": 25.79,
-      "change_pct": 20.009305953979492,
-      "amount": 1239248496.0,
-      "turnover": 18.03345489501953,
-      "industry": "软件开发",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "130124",
-      "seal_amount": 148383512.0
-    },
-    {
-      "code": "603029",
-      "name": "天鹅股份",
-      "price": 16.56,
-      "change_pct": 10.033222198486328,
-      "amount": 142263779.0,
-      "turnover": 7.243734359741211,
-      "industry": "专用设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "130721",
-      "seal_amount": 9162648.0
-    },
-    {
-      "code": "000545",
-      "name": "金浦钛业",
-      "price": 2.0,
-      "change_pct": 9.89011001586914,
-      "amount": 166457244.0,
-      "turnover": 8.717055320739746,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "131027",
-      "seal_amount": 9038800.0
-    },
-    {
-      "code": "002093",
-      "name": "国脉科技",
-      "price": 7.46,
-      "change_pct": 10.029498100280762,
-      "amount": 249379468.0,
-      "turnover": 3.45949387550354,
-      "industry": "教育行业",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "131657",
-      "seal_amount": 57138378.0
-    },
-    {
-      "code": "002054",
-      "name": "德美化工",
-      "price": 6.74,
-      "change_pct": 9.95106029510498,
-      "amount": 220443204.0,
-      "turnover": 8.817914962768555,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "132457",
-      "seal_amount": 21199996.0
-    },
-    {
-      "code": "600810",
-      "name": "神马股份",
-      "price": 4.99,
-      "change_pct": 9.911893844604492,
-      "amount": 93927643.0,
-      "turnover": 1.8033366203308105,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "133003",
-      "seal_amount": 7288299.0
-    },
-    {
-      "code": "301153",
-      "name": "中科江南",
-      "price": 20.71,
-      "change_pct": 19.988412857055664,
-      "amount": 584739840.0,
-      "turnover": 9.213895797729492,
-      "industry": "软件开发",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "135918",
-      "seal_amount": 30592584.0
-    },
-    {
-      "code": "002104",
-      "name": "恒宝股份",
-      "price": 9.47,
-      "change_pct": 9.988385200500488,
-      "amount": 474392272.0,
-      "turnover": 8.6182279586792,
-      "industry": "通信设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "140000",
-      "seal_amount": 99428541.0
-    },
-    {
-      "code": "003040",
-      "name": "楚天龙",
-      "price": 13.66,
-      "change_pct": 9.98389720916748,
-      "amount": 1130943760.0,
-      "turnover": 19.318342208862305,
-      "industry": "通信设备",
-      "reason": "6/3",
-      "continuous": 1,
-      "first_time": "140300",
-      "seal_amount": 45718654.0
-    },
-    {
-      "code": "002017",
-      "name": "东信和平",
-      "price": 13.01,
-      "change_pct": 9.974640846252441,
-      "amount": 465100528.0,
-      "turnover": 6.417300224304199,
-      "industry": "通信设备",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "141251",
-      "seal_amount": 61169767.0
-    },
-    {
-      "code": "600198",
-      "name": "大唐电信",
-      "price": 7.28,
-      "change_pct": 9.969788551330566,
-      "amount": 473823728.0,
-      "turnover": 5.30781888961792,
-      "industry": "通信设备",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "141940",
-      "seal_amount": 74605440.0
-    },
-    {
-      "code": "002388",
-      "name": "新亚制程",
-      "price": 6.18,
-      "change_pct": 9.964412689208984,
-      "amount": 732718832.0,
-      "turnover": 25.20635223388672,
-      "industry": "其他电源设备",
-      "reason": "2/2",
-      "continuous": 2,
-      "first_time": "143451",
-      "seal_amount": 28260491.0
-    },
-    {
-      "code": "002274",
-      "name": "华昌化工",
-      "price": 4.91,
-      "change_pct": 10.089685440063477,
-      "amount": 232112494.0,
-      "turnover": 5.224730014801025,
-      "industry": "化学制品",
-      "reason": "1/1",
-      "continuous": 1,
-      "first_time": "145651",
-      "seal_amount": 7558699.0
+      "first_time": "092502",
+      "seal_amount": 465305742.0
     }
   ],
   "industry_flow": [
     {
-      "name": "基础化工",
-      "code": "BK1206",
-      "net_inflow": 2028450560.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 236.0
-    },
-    {
-      "name": "化学制品",
-      "code": "BK0538",
-      "net_inflow": 1740517680.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 310.0
-    },
-    {
-      "name": "电子化学品Ⅲ",
-      "code": "BK1332",
-      "net_inflow": 1357352544.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 249.0
-    },
-    {
-      "name": "电子化学品Ⅱ",
-      "code": "BK1039",
-      "net_inflow": 1357352544.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 249.0
-    },
-    {
-      "name": "有色金属",
-      "code": "BK0478",
-      "net_inflow": 963722240.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 64.0
-    },
-    {
-      "name": "贵金属",
-      "code": "BK0732",
-      "net_inflow": 835568528.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 293.0
-    },
-    {
-      "name": "氟化工",
-      "code": "BK1424",
-      "net_inflow": 791340832.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 668.0
-    },
-    {
-      "name": "化学原料",
-      "code": "BK1019",
-      "net_inflow": 590784624.0,
-      "rise_count": 0,
-      "fall_count": 0,
-      "change_pct": 346.0
-    },
-    {
-      "name": "金属制品",
-      "code": "BK1396",
-      "net_inflow": 572847584.0,
+      "name": "综合Ⅲ",
+      "code": "BK1627",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
       "change_pct": 0.0
     },
     {
-      "name": "其他化学制品",
-      "code": "BK1428",
-      "net_inflow": 544706832.0,
+      "name": "稀土",
+      "code": "BK1626",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 310.0
+      "change_pct": 2.0
     },
     {
-      "name": "半导体材料",
-      "code": "BK1325",
-      "net_inflow": 503326192.0,
+      "name": "钨",
+      "code": "BK1625",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 81.0
+      "change_pct": 54.0
     },
     {
-      "name": "产业地产",
-      "code": "BK1344",
-      "net_inflow": 502571440.0,
+      "name": "其他小金属",
+      "code": "BK1624",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 188.0
+      "change_pct": 22.0
+    },
+    {
+      "name": "钼",
+      "code": "BK1623",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 33.0
+    },
+    {
+      "name": "镍",
+      "code": "BK1622",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 10.0
+    },
+    {
+      "name": "锂",
+      "code": "BK1621",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 33.0
+    },
+    {
+      "name": "钴",
+      "code": "BK1620",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 5.0
+    },
+    {
+      "name": "其他金属新材料",
+      "code": "BK1619",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 62.0
+    },
+    {
+      "name": "磁性材料",
+      "code": "BK1618",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 10.0
     },
     {
       "name": "黄金",
       "code": "BK1617",
-      "net_inflow": 501671424.0,
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 249.0
+      "change_pct": 63.0
     },
     {
-      "name": "工业金属",
-      "code": "BK1287",
-      "net_inflow": 485464944.0,
+      "name": "白银",
+      "code": "BK1616",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 118.0
+      "change_pct": -18.0
     },
     {
       "name": "铜",
       "code": "BK1615",
-      "net_inflow": 483468704.0,
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 150.0
+      "change_pct": 37.0
     },
     {
-      "name": "电池",
-      "code": "BK1033",
-      "net_inflow": 427748000.0,
+      "name": "铅锌",
+      "code": "BK1614",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 126.0
+      "change_pct": -35.0
     },
     {
-      "name": "横向通用软件",
-      "code": "BK1448",
-      "net_inflow": 410988368.0,
+      "name": "铝",
+      "code": "BK1613",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 490.0
+      "change_pct": 11.0
     },
     {
-      "name": "其他电子Ⅲ",
-      "code": "BK1336",
-      "net_inflow": 381333680.0,
+      "name": "农商行Ⅲ",
+      "code": "BK1612",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 110.0
+      "change_pct": 5.0
     },
     {
-      "name": "其他电子Ⅱ",
-      "code": "BK1223",
-      "net_inflow": 381333680.0,
+      "name": "国有大型银行Ⅲ",
+      "code": "BK1611",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 110.0
+      "change_pct": -14.0
     },
     {
-      "name": "通用设备",
-      "code": "BK0545",
-      "net_inflow": 342428672.0,
+      "name": "股份制银行Ⅲ",
+      "code": "BK1610",
+      "net_inflow": 0.0,
       "rise_count": 0,
       "fall_count": 0,
-      "change_pct": 77.0
+      "change_pct": 6.0
+    },
+    {
+      "name": "城商行Ⅲ",
+      "code": "BK1609",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 6.0
+    },
+    {
+      "name": "中药Ⅲ",
+      "code": "BK1608",
+      "net_inflow": 0.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -4.0
     }
   ],
   "concept_flow": [
     {
-      "name": "氟化工概念",
-      "code": "BK0690",
-      "net_inflow": 2282247392.0,
-      "change_pct": 373.0
+      "name": "智算中心（AIDC）",
+      "code": "BK1794",
+      "net_inflow": 0.0,
+      "change_pct": -20.0
     },
     {
-      "name": "数字货币",
-      "code": "BK0883",
-      "net_inflow": 2241323504.0,
-      "change_pct": 419.0
+      "name": "物理AI",
+      "code": "BK1793",
+      "net_inflow": 0.0,
+      "change_pct": 11.0
     },
     {
-      "name": "工业气体",
-      "code": "BK0981",
-      "net_inflow": 2198627024.0,
-      "change_pct": 470.0
-    },
-    {
-      "name": "氦气概念",
-      "code": "BK0949",
-      "net_inflow": 1617700816.0,
-      "change_pct": 527.0
-    },
-    {
-      "name": "量子科技",
-      "code": "BK0710",
-      "net_inflow": 1473094656.0,
-      "change_pct": 462.0
-    },
-    {
-      "name": "核能核电",
-      "code": "BK0577",
-      "net_inflow": 1467921920.0,
-      "change_pct": 116.0
-    },
-    {
-      "name": "光刻胶",
-      "code": "BK1753",
-      "net_inflow": 1419524096.0,
-      "change_pct": 204.0
-    },
-    {
-      "name": "黄金概念",
-      "code": "BK0547",
-      "net_inflow": 1408277312.0,
-      "change_pct": 166.0
-    },
-    {
-      "name": "腾讯概念",
-      "code": "BK1189",
-      "net_inflow": 1398925824.0,
-      "change_pct": 188.0
-    },
-    {
-      "name": "区块链",
-      "code": "BK0830",
-      "net_inflow": 1367099648.0,
-      "change_pct": 201.0
-    },
-    {
-      "name": "中芯概念",
-      "code": "BK0935",
-      "net_inflow": 1334953984.0,
-      "change_pct": 116.0
-    },
-    {
-      "name": "国资云概念",
-      "code": "BK1008",
-      "net_inflow": 1320582720.0,
-      "change_pct": 302.0
-    },
-    {
-      "name": "雄安新区",
-      "code": "BK0813",
-      "net_inflow": 1296887200.0,
-      "change_pct": 134.0
-    },
-    {
-      "name": "海绵城市",
-      "code": "BK0724",
-      "net_inflow": 1279552528.0,
-      "change_pct": 97.0
-    },
-    {
-      "name": "水利建设",
-      "code": "BK0597",
-      "net_inflow": 1267546752.0,
-      "change_pct": 134.0
-    },
-    {
-      "name": "化工原料",
-      "code": "BK0512",
-      "net_inflow": 1258677328.0,
-      "change_pct": 267.0
-    },
-    {
-      "name": "京津冀",
-      "code": "BK0684",
-      "net_inflow": 1080663952.0,
-      "change_pct": 113.0
-    },
-    {
-      "name": "光刻机",
-      "code": "BK0884",
-      "net_inflow": 1061846016.0,
-      "change_pct": 151.0
+      "name": "算力租赁",
+      "code": "BK1792",
+      "net_inflow": 0.0,
+      "change_pct": -16.0
     },
     {
       "name": "金属铜",
       "code": "BK1791",
-      "net_inflow": 1051146896.0,
-      "change_pct": 136.0
+      "net_inflow": 0.0,
+      "change_pct": 26.0
+    },
+    {
+      "name": "金属回收",
+      "code": "BK1790",
+      "net_inflow": 0.0,
+      "change_pct": 20.0
     },
     {
       "name": "金属铅",
       "code": "BK1789",
-      "net_inflow": 993717408.0,
-      "change_pct": 190.0
+      "net_inflow": 0.0,
+      "change_pct": 10.0
+    },
+    {
+      "name": "金属锌",
+      "code": "BK1788",
+      "net_inflow": 0.0,
+      "change_pct": 11.0
+    },
+    {
+      "name": "金属钴",
+      "code": "BK1787",
+      "net_inflow": 0.0,
+      "change_pct": 16.0
+    },
+    {
+      "name": "广东自贸区",
+      "code": "BK1786",
+      "net_inflow": 0.0,
+      "change_pct": 9.0
+    },
+    {
+      "name": "福建自贸区",
+      "code": "BK1785",
+      "net_inflow": 0.0,
+      "change_pct": 15.0
+    },
+    {
+      "name": "中韩自贸区",
+      "code": "BK1784",
+      "net_inflow": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "name": "汽车电子",
+      "code": "BK1783",
+      "net_inflow": 0.0,
+      "change_pct": -8.0
+    },
+    {
+      "name": "禽流感",
+      "code": "BK1782",
+      "net_inflow": 0.0,
+      "change_pct": -2.0
+    },
+    {
+      "name": "华为鲲鹏",
+      "code": "BK1781",
+      "net_inflow": 0.0,
+      "change_pct": -65.0
+    },
+    {
+      "name": "两轮车",
+      "code": "BK1780",
+      "net_inflow": 0.0,
+      "change_pct": -14.0
+    },
+    {
+      "name": "柔性直流输电",
+      "code": "BK1779",
+      "net_inflow": 0.0,
+      "change_pct": 9.0
+    },
+    {
+      "name": "硅能源",
+      "code": "BK1778",
+      "net_inflow": 0.0,
+      "change_pct": -6.0
+    },
+    {
+      "name": "MCU芯片",
+      "code": "BK1777",
+      "net_inflow": 0.0,
+      "change_pct": -22.0
+    },
+    {
+      "name": "黑龙江自贸区",
+      "code": "BK1776",
+      "net_inflow": 0.0,
+      "change_pct": -7.0
+    },
+    {
+      "name": "民营医院",
+      "code": "BK1775",
+      "net_inflow": 0.0,
+      "change_pct": -20.0
     }
   ],
   "sector_volume": [
     {
-      "name": "民爆制品",
-      "volume": 4962148442.0,
-      "change_pct": 886.0,
-      "turnover": 337.0
+      "name": "餐饮",
+      "volume": 18375899.0,
+      "change_pct": 379.0,
+      "turnover": 14.0
     },
     {
-      "name": "氟化工",
-      "volume": 7506316253.0,
-      "change_pct": 668.0,
-      "turnover": 433.0
+      "name": "涂料",
+      "volume": 4999296.0,
+      "change_pct": 302.0,
+      "turnover": 2.0
     },
     {
-      "name": "其他化学原料",
-      "volume": 4101350043.0,
-      "change_pct": 506.0,
-      "turnover": 245.0
+      "name": "酒店餐饮",
+      "volume": 28449270.0,
+      "change_pct": 261.0,
+      "turnover": 7.0
     },
     {
-      "name": "横向通用软件",
-      "volume": 20626889810.0,
-      "change_pct": 490.0,
-      "turnover": 576.0
+      "name": "酒店",
+      "volume": 10073371.0,
+      "change_pct": 182.0,
+      "turnover": 3.0
     },
     {
-      "name": "学历教育",
-      "volume": 351635648.0,
-      "change_pct": 468.0,
-      "turnover": 334.0
+      "name": "教育运营及其他",
+      "volume": 1474200.0,
+      "change_pct": 174.0,
+      "turnover": 3.0
     },
     {
-      "name": "白银",
-      "volume": 4540412301.0,
-      "change_pct": 442.0,
-      "turnover": 605.0
+      "name": "其他酒类",
+      "volume": 100610704.0,
+      "change_pct": 147.0,
+      "turnover": 11.0
     },
     {
-      "name": "钛白粉",
-      "volume": 930335995.0,
-      "change_pct": 383.0,
-      "turnover": 263.0
+      "name": "人工景区",
+      "volume": 4380632.0,
+      "change_pct": 127.0,
+      "turnover": 1.0
     },
     {
-      "name": "无机盐",
-      "volume": 3859375988.0,
-      "change_pct": 347.0,
-      "turnover": 328.0
+      "name": "自然景区",
+      "volume": 53593385.0,
+      "change_pct": 124.0,
+      "turnover": 11.0
     },
     {
-      "name": "化学原料",
-      "volume": 15586387404.0,
-      "change_pct": 346.0,
-      "turnover": 209.0
+      "name": "旅游及景区",
+      "volume": 60628774.0,
+      "change_pct": 122.0,
+      "turnover": 4.0
     },
     {
-      "name": "煤化工",
-      "volume": 3375621388.0,
-      "change_pct": 327.0,
-      "turnover": 198.0
+      "name": "冰洗",
+      "volume": 72196697.0,
+      "change_pct": 120.0,
+      "turnover": 11.0
     },
     {
-      "name": "金融信息服务",
-      "volume": 1609591676.0,
-      "change_pct": 322.0,
-      "turnover": 535.0
+      "name": "旅游综合",
+      "volume": 2654757.0,
+      "change_pct": 116.0,
+      "turnover": 1.0
     },
     {
-      "name": "聚氨酯",
-      "volume": 3599986333.0,
-      "change_pct": 321.0,
-      "turnover": 478.0
+      "name": "非白酒",
+      "volume": 111072913.0,
+      "change_pct": 96.0,
+      "turnover": 6.0
     },
     {
-      "name": "其他化学制品",
-      "volume": 11047629486.0,
-      "change_pct": 310.0,
-      "turnover": 335.0
+      "name": "燃料电池",
+      "volume": 209428.0,
+      "change_pct": 95.0,
+      "turnover": 1.0
     },
     {
-      "name": "化学制品",
-      "volume": 40426868572.0,
-      "change_pct": 310.0,
-      "turnover": 326.0
+      "name": "百货",
+      "volume": 63836265.0,
+      "change_pct": 91.0,
+      "turnover": 7.0
     },
     {
-      "name": "果蔬加工",
-      "volume": 294471847.0,
-      "change_pct": 305.0,
-      "turnover": 105.0
+      "name": "超市",
+      "volume": 36951378.0,
+      "change_pct": 91.0,
+      "turnover": 3.0
     },
     {
-      "name": "磷肥及磷化工",
-      "volume": 2630645155.0,
-      "change_pct": 300.0,
-      "turnover": 159.0
+      "name": "白色家电",
+      "volume": 105869714.0,
+      "change_pct": 84.0,
+      "turnover": 5.0
     },
     {
-      "name": "软件开发",
-      "volume": 67778084335.0,
-      "change_pct": 297.0,
-      "turnover": 544.0
+      "name": "电商服务",
+      "volume": 10613746.0,
+      "change_pct": 82.0,
+      "turnover": 1.0
     },
     {
-      "name": "鞋帽及其他",
-      "volume": 2494860902.0,
-      "change_pct": 293.0,
-      "turnover": 469.0
+      "name": "资产管理",
+      "volume": 937271.0,
+      "change_pct": 71.0,
+      "turnover": 0.0
     },
     {
-      "name": "贵金属",
-      "volume": 13465427190.0,
-      "change_pct": 293.0,
-      "turnover": 291.0
+      "name": "零食",
+      "volume": 16899981.0,
+      "change_pct": 70.0,
+      "turnover": 6.0
     },
     {
-      "name": "氮肥",
-      "volume": 2358937489.0,
-      "change_pct": 287.0,
-      "turnover": 566.0
+      "name": "水泥制品",
+      "volume": 2731903.0,
+      "change_pct": 70.0,
+      "turnover": 1.0
     },
     {
-      "name": "大宗用纸",
-      "volume": 947311504.0,
-      "change_pct": 277.0,
-      "turnover": 207.0
+      "name": "其他农产品加工",
+      "volume": 139699145.0,
+      "change_pct": 70.0,
+      "turnover": 26.0
     },
     {
-      "name": "橡胶助剂",
-      "volume": 1885581340.0,
-      "change_pct": 273.0,
-      "turnover": 542.0
+      "name": "旅游零售Ⅲ",
+      "volume": 14623950.0,
+      "change_pct": 69.0,
+      "turnover": 2.0
     },
     {
-      "name": "锦纶",
-      "volume": 250677971.0,
-      "change_pct": 266.0,
-      "turnover": 137.0
+      "name": "旅游零售Ⅱ",
+      "volume": 14623950.0,
+      "change_pct": 69.0,
+      "turnover": 2.0
     },
     {
-      "name": "涂料油墨",
-      "volume": 3092348912.0,
-      "change_pct": 266.0,
-      "turnover": 415.0
+      "name": "动物保健Ⅲ",
+      "volume": 6608092.0,
+      "change_pct": 68.0,
+      "turnover": 1.0
     },
     {
-      "name": "会展服务",
-      "volume": 345080586.0,
-      "change_pct": 262.0,
-      "turnover": 315.0
-    },
-    {
-      "name": "有机硅",
-      "volume": 2992803667.0,
-      "change_pct": 257.0,
-      "turnover": 413.0
-    },
-    {
-      "name": "个护小家电",
-      "volume": 160712183.0,
-      "change_pct": 252.0,
-      "turnover": 101.0
+      "name": "动物保健Ⅱ",
+      "volume": 6608092.0,
+      "change_pct": 68.0,
+      "turnover": 1.0
     },
     {
       "name": "黄金",
-      "volume": 8925014888.0,
-      "change_pct": 249.0,
-      "turnover": 208.0
+      "volume": 63209151.0,
+      "change_pct": 63.0,
+      "turnover": 1.0
     },
     {
-      "name": "电子化学品Ⅲ",
-      "volume": 34595593955.0,
-      "change_pct": 249.0,
-      "turnover": 716.0
+      "name": "其他金属新材料",
+      "volume": 24088050.0,
+      "change_pct": 62.0,
+      "turnover": 7.0
     },
     {
-      "name": "电子化学品Ⅱ",
-      "volume": 34595593955.0,
-      "change_pct": 249.0,
-      "turnover": 716.0
+      "name": "激光设备",
+      "volume": 48553711.0,
+      "change_pct": 61.0,
+      "turnover": 2.0
+    },
+    {
+      "name": "烘焙食品",
+      "volume": 5294766.0,
+      "change_pct": 60.0,
+      "turnover": 1.0
+    },
+    {
+      "name": "人力资源服务",
+      "volume": 6011910.0,
+      "change_pct": 58.0,
+      "turnover": 2.0
     }
   ],
   "market": {},
   "summary": {
-    "date": "2026-12-03",
-    "total_zt": 82,
+    "date": "2026-12-08",
+    "total_zt": 3,
     "key_points": [
-      "🔥 涨停股集中板块：化学制品(32只)、IT服务Ⅱ(6只)、通信设备(5只)、软件开发(5只)、专用设备(4只)",
-      "💰 主力资金流入前三：基础化工(20.3亿)、化学制品(17.4亿)、电子化学品Ⅲ(13.6亿)",
-      "🎯 概念板块涨幅前三：氦气概念(+527.00%)、工业气体(+470.00%)、量子科技(+462.00%)"
+      "🔥 涨停股集中板块：酒店餐饮(1只)、家居用品(1只)、金属新材(1只)",
+      "🎯 概念板块涨幅前三：金属铜(+26.00%)、金属回收(+20.00%)、金属钴(+16.00%)"
     ]
   }
 }
