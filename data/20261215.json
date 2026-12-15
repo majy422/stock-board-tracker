@@ -1,0 +1,1001 @@
+{
+  "update_time": "2026-12-15 09:35:56",
+  "zt_stocks": [
+    {
+      "code": "600719",
+      "name": "大连热电",
+      "price": 7.46,
+      "change_pct": 10.029498100280762,
+      "amount": 83501899.0,
+      "turnover": 2.7665088176727295,
+      "industry": "电力设备",
+      "reason": "3/3",
+      "continuous": 3,
+      "first_time": "092502",
+      "seal_amount": 108386026.0
+    },
+    {
+      "code": "001259",
+      "name": "利仁科技",
+      "price": 40.67,
+      "change_pct": 10.0081148147583,
+      "amount": 25129617.0,
+      "turnover": 1.2996245622634888,
+      "industry": "小家电",
+      "reason": "2/2",
+      "continuous": 2,
+      "first_time": "093000",
+      "seal_amount": 45635807.0
+    },
+    {
+      "code": "600376",
+      "name": "首开股份",
+      "price": 2.88,
+      "change_pct": 9.923664093017578,
+      "amount": 193521884.0,
+      "turnover": 2.61851167678833,
+      "industry": "房地产开发",
+      "reason": "2/2",
+      "continuous": 2,
+      "first_time": "093007",
+      "seal_amount": 97319462.0
+    },
+    {
+      "code": "000572",
+      "name": "海马汽车",
+      "price": 3.41,
+      "change_pct": 10.0,
+      "amount": 573453664.0,
+      "turnover": 10.461614608764648,
+      "industry": "乘用车",
+      "reason": "2/2",
+      "continuous": 2,
+      "first_time": "093009",
+      "seal_amount": 59893403.0
+    },
+    {
+      "code": "600712",
+      "name": "南宁百货",
+      "price": 5.52,
+      "change_pct": 9.960159301757812,
+      "amount": 562537456.0,
+      "turnover": 19.341764450073242,
+      "industry": "一般零售",
+      "reason": "6/4",
+      "continuous": 1,
+      "first_time": "093102",
+      "seal_amount": 11365128.0
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "price": 11.32,
+      "change_pct": 10.00971794128418,
+      "amount": 335162608.0,
+      "turnover": 2.5188796520233154,
+      "industry": "半导体",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "093127",
+      "seal_amount": 100588625.0
+    },
+    {
+      "code": "600375",
+      "name": "汉马科技",
+      "price": 3.16,
+      "change_pct": 10.10452938079834,
+      "amount": 113665857.0,
+      "turnover": 2.4974050521850586,
+      "industry": "商用车",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "093130",
+      "seal_amount": 61494548.0
+    },
+    {
+      "code": "603400",
+      "name": "华之杰",
+      "price": 34.1,
+      "change_pct": 10.0,
+      "amount": 107305903.0,
+      "turnover": 8.838430404663086,
+      "industry": "通用设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094210",
+      "seal_amount": 17133204.0
+    },
+    {
+      "code": "603119",
+      "name": "浙江荣泰",
+      "price": 61.86,
+      "change_pct": 9.992887496948242,
+      "amount": 1375356304.0,
+      "turnover": 4.832213878631592,
+      "industry": "汽车零部件",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094232",
+      "seal_amount": 110688324.0
+    },
+    {
+      "code": "300278",
+      "name": "华昌达",
+      "price": 4.13,
+      "change_pct": 20.05813980102539,
+      "amount": 508563840.0,
+      "turnover": 9.006377220153809,
+      "industry": "自动化设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094351",
+      "seal_amount": 38832097.0
+    },
+    {
+      "code": "002480",
+      "name": "新筑股份",
+      "price": 5.64,
+      "change_pct": 9.941520690917969,
+      "amount": 190313567.0,
+      "turnover": 4.45169734954834,
+      "industry": "电力设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094442",
+      "seal_amount": 29907228.0
+    },
+    {
+      "code": "003021",
+      "name": "兆威机电",
+      "price": 99.88,
+      "change_pct": 10.0,
+      "amount": 877481920.0,
+      "turnover": 4.370021820068359,
+      "industry": "电机Ⅱ",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094448",
+      "seal_amount": 132000708.0
+    },
+    {
+      "code": "002031",
+      "name": "巨轮智能",
+      "price": 5.1,
+      "change_pct": 9.913793563842773,
+      "amount": 1095163856.0,
+      "turnover": 9.887516975402832,
+      "industry": "专用设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "094554",
+      "seal_amount": 141193683.0
+    },
+    {
+      "code": "603637",
+      "name": "镇海股份",
+      "price": 10.98,
+      "change_pct": 10.020039558410645,
+      "amount": 123933086.0,
+      "turnover": 4.825901985168457,
+      "industry": "专业工程",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "095022",
+      "seal_amount": 75866891.0
+    },
+    {
+      "code": "002058",
+      "name": "紫竹高科",
+      "price": 21.51,
+      "change_pct": 10.025575637817383,
+      "amount": 322186528.0,
+      "turnover": 10.778230667114258,
+      "industry": "电池",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "095445",
+      "seal_amount": 26715420.0
+    },
+    {
+      "code": "600403",
+      "name": "大有能源",
+      "price": 5.94,
+      "change_pct": 10.0,
+      "amount": 747533312.0,
+      "turnover": 5.405058860778809,
+      "industry": "煤炭开采",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "095502",
+      "seal_amount": 56351859.0
+    },
+    {
+      "code": "002674",
+      "name": "兴业科技",
+      "price": 17.15,
+      "change_pct": 10.006414413452148,
+      "amount": 217856505.0,
+      "turnover": 4.453218936920166,
+      "industry": "纺织服装",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "095724",
+      "seal_amount": 65211160.0
+    },
+    {
+      "code": "600903",
+      "name": "贵州燃气",
+      "price": 6.15,
+      "change_pct": 10.017889022827148,
+      "amount": 254337771.0,
+      "turnover": 3.6711337566375732,
+      "industry": "燃气Ⅱ",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "095851",
+      "seal_amount": 59175601.0
+    },
+    {
+      "code": "600854",
+      "name": "春兰股份",
+      "price": 4.55,
+      "change_pct": 9.90338134765625,
+      "amount": 180507873.0,
+      "turnover": 7.765618801116943,
+      "industry": "白色家电",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "100033",
+      "seal_amount": 2796430.0
+    },
+    {
+      "code": "301513",
+      "name": "尚水智能",
+      "price": 58.68,
+      "change_pct": 20.0,
+      "amount": 448116864.0,
+      "turnover": 37.766239166259766,
+      "industry": "电池",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "100051",
+      "seal_amount": 58608234.0
+    },
+    {
+      "code": "603200",
+      "name": "上海洗霸",
+      "price": 46.16,
+      "change_pct": 10.009532928466797,
+      "amount": 693881744.0,
+      "turnover": 8.837754249572754,
+      "industry": "环境治理",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "100558",
+      "seal_amount": 44950608.0
+    },
+    {
+      "code": "000593",
+      "name": "德龙汇能",
+      "price": 20.53,
+      "change_pct": 10.02143669128418,
+      "amount": 419717568.0,
+      "turnover": 5.935641765594482,
+      "industry": "燃气Ⅱ",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "100642",
+      "seal_amount": 50684443.0
+    },
+    {
+      "code": "603203",
+      "name": "快克智能",
+      "price": 41.42,
+      "change_pct": 10.013279914855957,
+      "amount": 1104598304.0,
+      "turnover": 8.50522232055664,
+      "industry": "自动化设备",
+      "reason": "5/3",
+      "continuous": 1,
+      "first_time": "100806",
+      "seal_amount": 29089928.0
+    },
+    {
+      "code": "600171",
+      "name": "上海贝岭",
+      "price": 25.54,
+      "change_pct": 9.991386413574219,
+      "amount": 1277989888.0,
+      "turnover": 7.360344886779785,
+      "industry": "半导体",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "100905",
+      "seal_amount": 148551979.0
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "price": 29.71,
+      "change_pct": 9.996297836303711,
+      "amount": 573225216.0,
+      "turnover": 11.25460147857666,
+      "industry": "装修建材",
+      "reason": "5/3",
+      "continuous": 2,
+      "first_time": "101206",
+      "seal_amount": 24906130.0
+    },
+    {
+      "code": "600658",
+      "name": "电子城",
+      "price": 4.17,
+      "change_pct": 10.026385307312012,
+      "amount": 462219392.0,
+      "turnover": 10.255258560180664,
+      "industry": "房地产开发",
+      "reason": "4/3",
+      "continuous": 1,
+      "first_time": "101732",
+      "seal_amount": 6872994.0
+    },
+    {
+      "code": "000559",
+      "name": "万向钱潮",
+      "price": 12.09,
+      "change_pct": 10.009099960327148,
+      "amount": 1825183968.0,
+      "turnover": 4.754683494567871,
+      "industry": "汽车零部件",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "102554",
+      "seal_amount": 102644124.0
+    },
+    {
+      "code": "002077",
+      "name": "大港股份",
+      "price": 14.07,
+      "change_pct": 10.007819175720215,
+      "amount": 811747376.0,
+      "turnover": 10.257230758666992,
+      "industry": "半导体",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "102727",
+      "seal_amount": 64675836.0
+    },
+    {
+      "code": "603135",
+      "name": "中重科技",
+      "price": 8.93,
+      "change_pct": 9.975369453430176,
+      "amount": 191165486.0,
+      "turnover": 3.5380892753601074,
+      "industry": "专用设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "103400",
+      "seal_amount": 34816462.0
+    },
+    {
+      "code": "605488",
+      "name": "福莱新材",
+      "price": 55.35,
+      "change_pct": 9.996025085449219,
+      "amount": 2366529120.0,
+      "turnover": 14.923944473266602,
+      "industry": "塑料制品",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "103945",
+      "seal_amount": 84973320.0
+    },
+    {
+      "code": "603926",
+      "name": "铁流股份",
+      "price": 23.0,
+      "change_pct": 9.995217323303223,
+      "amount": 248226791.0,
+      "turnover": 4.961195468902588,
+      "industry": "汽车零部件",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "104706",
+      "seal_amount": 50255000.0
+    },
+    {
+      "code": "002576",
+      "name": "通达动力",
+      "price": 14.67,
+      "change_pct": 9.970015525817871,
+      "amount": 199017789.0,
+      "turnover": 8.563291549682617,
+      "industry": "电机Ⅱ",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "104839",
+      "seal_amount": 20464650.0
+    },
+    {
+      "code": "002364",
+      "name": "中恒电气",
+      "price": 26.0,
+      "change_pct": 9.98307991027832,
+      "amount": 2031702752.0,
+      "turnover": 14.405216217041016,
+      "industry": "其他电源设备",
+      "reason": "2/2",
+      "continuous": 2,
+      "first_time": "111924",
+      "seal_amount": 151108750.0
+    },
+    {
+      "code": "002133",
+      "name": "广宇集团",
+      "price": 2.52,
+      "change_pct": 10.043667793273926,
+      "amount": 66579685.0,
+      "turnover": 3.5394537448883057,
+      "industry": "房地产开发",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "130027",
+      "seal_amount": 29390760.0
+    },
+    {
+      "code": "301502",
+      "name": "华阳智能",
+      "price": 62.92,
+      "change_pct": 20.00762939453125,
+      "amount": 375916384.0,
+      "turnover": 27.8645076751709,
+      "industry": "电机Ⅱ",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "130612",
+      "seal_amount": 32968381.0
+    },
+    {
+      "code": "601127",
+      "name": "赛力斯",
+      "price": 45.38,
+      "change_pct": 10.012121200561523,
+      "amount": 2485375728.0,
+      "turnover": 3.60452938079834,
+      "industry": "乘用车",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "130924",
+      "seal_amount": 230353418.0
+    },
+    {
+      "code": "605555",
+      "name": "德昌股份",
+      "price": 11.96,
+      "change_pct": 10.02759838104248,
+      "amount": 116905541.0,
+      "turnover": 2.109544277191162,
+      "industry": "小家电",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "131258",
+      "seal_amount": 34042621.0
+    },
+    {
+      "code": "603316",
+      "name": "诚邦股份",
+      "price": 12.82,
+      "change_pct": 10.04291820526123,
+      "amount": 481233984.0,
+      "turnover": 15.76526927947998,
+      "industry": "半导体",
+      "reason": "6/4",
+      "continuous": 1,
+      "first_time": "134540",
+      "seal_amount": 65002528.0
+    },
+    {
+      "code": "000890",
+      "name": "法尔胜",
+      "price": 6.47,
+      "change_pct": 10.034013748168945,
+      "amount": 520698352.0,
+      "turnover": 20.314672470092773,
+      "industry": "环保设备",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "134615",
+      "seal_amount": 35808862.0
+    },
+    {
+      "code": "600641",
+      "name": "先导基电",
+      "price": 33.21,
+      "change_pct": 10.003313064575195,
+      "amount": 3142454384.0,
+      "turnover": 10.693479537963867,
+      "industry": "半导体",
+      "reason": "1/1",
+      "continuous": 1,
+      "first_time": "135353",
+      "seal_amount": 153726732.0
+    }
+  ],
+  "industry_flow": [
+    {
+      "name": "半导体",
+      "code": "BK1036",
+      "net_inflow": 4324874240.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 182.0
+    },
+    {
+      "name": "电子",
+      "code": "BK1201",
+      "net_inflow": 2990517504.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 75.0
+    },
+    {
+      "name": "通信网络设备及器件",
+      "code": "BK1591",
+      "net_inflow": 2247728128.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -10.0
+    },
+    {
+      "name": "通信设备",
+      "code": "BK0448",
+      "net_inflow": 2038111488.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -43.0
+    },
+    {
+      "name": "通信",
+      "code": "BK1215",
+      "net_inflow": 1982913280.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": -70.0
+    },
+    {
+      "name": "半导体设备",
+      "code": "BK1326",
+      "net_inflow": 1761102592.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 387.0
+    },
+    {
+      "name": "汽车",
+      "code": "BK1211",
+      "net_inflow": 1531993344.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 98.0
+    },
+    {
+      "name": "汽车零部件",
+      "code": "BK0481",
+      "net_inflow": 1197669376.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 100.0
+    },
+    {
+      "name": "自动化设备",
+      "code": "BK1237",
+      "net_inflow": 1008935648.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 189.0
+    },
+    {
+      "name": "数字芯片设计",
+      "code": "BK1331",
+      "net_inflow": 904742912.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 122.0
+    },
+    {
+      "name": "底盘与发动机系统",
+      "code": "BK1526",
+      "net_inflow": 851324896.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 133.0
+    },
+    {
+      "name": "专用设备",
+      "code": "BK0910",
+      "net_inflow": 744428752.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 44.0
+    },
+    {
+      "name": "机械设备",
+      "code": "BK1205",
+      "net_inflow": 724872192.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 64.0
+    },
+    {
+      "name": "其他专用设备",
+      "code": "BK1405",
+      "net_inflow": 720767440.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 79.0
+    },
+    {
+      "name": "电动乘用车",
+      "code": "BK1519",
+      "net_inflow": 659576560.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 296.0
+    },
+    {
+      "name": "塑料",
+      "code": "BK0454",
+      "net_inflow": 636338000.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 61.0
+    },
+    {
+      "name": "半导体材料",
+      "code": "BK1325",
+      "net_inflow": 603519184.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 219.0
+    },
+    {
+      "name": "乘用车",
+      "code": "BK1262",
+      "net_inflow": 598430752.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 151.0
+    },
+    {
+      "name": "工控设备",
+      "code": "BK1407",
+      "net_inflow": 469991744.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 197.0
+    },
+    {
+      "name": "机器人",
+      "code": "BK1408",
+      "net_inflow": 454654880.0,
+      "rise_count": 0,
+      "fall_count": 0,
+      "change_pct": 202.0
+    }
+  ],
+  "concept_flow": [
+    {
+      "name": "科技风格",
+      "code": "BK1713",
+      "net_inflow": 4632430080.0,
+      "change_pct": 83.0
+    },
+    {
+      "name": "人形机器人",
+      "code": "BK1184",
+      "net_inflow": 4233742592.0,
+      "change_pct": 146.0
+    },
+    {
+      "name": "百元股",
+      "code": "BK1059",
+      "net_inflow": 4063570944.0,
+      "change_pct": 162.0
+    },
+    {
+      "name": "半导体概念",
+      "code": "BK0917",
+      "net_inflow": 3523074816.0,
+      "change_pct": 94.0
+    },
+    {
+      "name": "基金重仓",
+      "code": "BK0536",
+      "net_inflow": 3401751808.0,
+      "change_pct": 121.0
+    },
+    {
+      "name": "大盘成长",
+      "code": "BK1665",
+      "net_inflow": 3393886976.0,
+      "change_pct": 41.0
+    },
+    {
+      "name": "存储芯片",
+      "code": "BK1137",
+      "net_inflow": 2769550336.0,
+      "change_pct": 142.0
+    },
+    {
+      "name": "先进封装",
+      "code": "BK1101",
+      "net_inflow": 2748387072.0,
+      "change_pct": 152.0
+    },
+    {
+      "name": "机器人概念",
+      "code": "BK1090",
+      "net_inflow": 2169044992.0,
+      "change_pct": 63.0
+    },
+    {
+      "name": "保险新进",
+      "code": "BK1686",
+      "net_inflow": 2097383424.0,
+      "change_pct": 71.0
+    },
+    {
+      "name": "中芯概念",
+      "code": "BK0935",
+      "net_inflow": 2033961728.0,
+      "change_pct": 166.0
+    },
+    {
+      "name": "汽车电子",
+      "code": "BK1783",
+      "net_inflow": 2005514496.0,
+      "change_pct": 51.0
+    },
+    {
+      "name": "CPO概念",
+      "code": "BK1128",
+      "net_inflow": 1952494848.0,
+      "change_pct": 54.0
+    },
+    {
+      "name": "光通信模块",
+      "code": "BK1136",
+      "net_inflow": 1601588224.0,
+      "change_pct": 66.0
+    },
+    {
+      "name": "高端装备",
+      "code": "BK1762",
+      "net_inflow": 1538285056.0,
+      "change_pct": 81.0
+    },
+    {
+      "name": "专精特新",
+      "code": "BK1005",
+      "net_inflow": 1536366848.0,
+      "change_pct": 35.0
+    },
+    {
+      "name": "基金增仓",
+      "code": "BK1690",
+      "net_inflow": 1427731200.0,
+      "change_pct": -8.0
+    },
+    {
+      "name": "高带宽内存",
+      "code": "BK1152",
+      "net_inflow": 1360461312.0,
+      "change_pct": 249.0
+    },
+    {
+      "name": "深证100R",
+      "code": "BK0743",
+      "net_inflow": 1324241920.0,
+      "change_pct": 6.0
+    },
+    {
+      "name": "创业成份",
+      "code": "BK0638",
+      "net_inflow": 1310146560.0,
+      "change_pct": 55.0
+    }
+  ],
+  "sector_volume": [
+    {
+      "name": "半导体设备",
+      "volume": 40194087181.0,
+      "change_pct": 387.0,
+      "turnover": 302.0
+    },
+    {
+      "name": "锂电专用设备",
+      "volume": 4624065212.0,
+      "change_pct": 362.0,
+      "turnover": 316.0
+    },
+    {
+      "name": "空调",
+      "volume": 5295087341.0,
+      "change_pct": 353.0,
+      "turnover": 95.0
+    },
+    {
+      "name": "电机Ⅲ",
+      "volume": 6587268356.0,
+      "change_pct": 342.0,
+      "turnover": 318.0
+    },
+    {
+      "name": "电机Ⅱ",
+      "volume": 6587268356.0,
+      "change_pct": 342.0,
+      "turnover": 318.0
+    },
+    {
+      "name": "纺织鞋类制造",
+      "volume": 162458816.0,
+      "change_pct": 300.0,
+      "turnover": 34.0
+    },
+    {
+      "name": "电动乘用车",
+      "volume": 5049755611.0,
+      "change_pct": 296.0,
+      "turnover": 144.0
+    },
+    {
+      "name": "辅料",
+      "volume": 451654278.0,
+      "change_pct": 251.0,
+      "turnover": 180.0
+    },
+    {
+      "name": "燃气Ⅲ",
+      "volume": 5001325955.0,
+      "change_pct": 250.0,
+      "turnover": 228.0
+    },
+    {
+      "name": "燃气Ⅱ",
+      "volume": 5001325955.0,
+      "change_pct": 250.0,
+      "turnover": 228.0
+    },
+    {
+      "name": "稀土",
+      "volume": 2825018134.0,
+      "change_pct": 230.0,
+      "turnover": 137.0
+    },
+    {
+      "name": "分立器件",
+      "volume": 12938215003.0,
+      "change_pct": 229.0,
+      "turnover": 351.0
+    },
+    {
+      "name": "半导体材料",
+      "volume": 24619311549.0,
+      "change_pct": 219.0,
+      "turnover": 397.0
+    },
+    {
+      "name": "机器人",
+      "volume": 10768155674.0,
+      "change_pct": 202.0,
+      "turnover": 404.0
+    },
+    {
+      "name": "印刷包装机械",
+      "volume": 1306114908.0,
+      "change_pct": 197.0,
+      "turnover": 346.0
+    },
+    {
+      "name": "工控设备",
+      "volume": 8648096299.0,
+      "change_pct": 197.0,
+      "turnover": 282.0
+    },
+    {
+      "name": "自动化设备",
+      "volume": 32251556663.0,
+      "change_pct": 189.0,
+      "turnover": 317.0
+    },
+    {
+      "name": "其他自动化设备",
+      "volume": 5266032034.0,
+      "change_pct": 185.0,
+      "turnover": 258.0
+    },
+    {
+      "name": "半导体",
+      "volume": 172436052188.0,
+      "change_pct": 182.0,
+      "turnover": 291.0
+    },
+    {
+      "name": "白银",
+      "volume": 2285479374.0,
+      "change_pct": 173.0,
+      "turnover": 310.0
+    },
+    {
+      "name": "集成电路封测",
+      "volume": 9082628184.0,
+      "change_pct": 170.0,
+      "turnover": 287.0
+    },
+    {
+      "name": "电池",
+      "volume": 34237588477.0,
+      "change_pct": 167.0,
+      "turnover": 204.0
+    },
+    {
+      "name": "乘用车",
+      "volume": 8107839303.0,
+      "change_pct": 151.0,
+      "turnover": 124.0
+    },
+    {
+      "name": "激光设备",
+      "volume": 7569272654.0,
+      "change_pct": 151.0,
+      "turnover": 346.0
+    },
+    {
+      "name": "磁性材料",
+      "volume": 2637268352.0,
+      "change_pct": 145.0,
+      "turnover": 197.0
+    },
+    {
+      "name": "摩托车",
+      "volume": 2938784515.0,
+      "change_pct": 145.0,
+      "turnover": 138.0
+    },
+    {
+      "name": "清洁小家电",
+      "volume": 2373411287.0,
+      "change_pct": 139.0,
+      "turnover": 155.0
+    },
+    {
+      "name": "电池化学品",
+      "volume": 10494136963.0,
+      "change_pct": 137.0,
+      "turnover": 168.0
+    },
+    {
+      "name": "底盘与发动机系统",
+      "volume": 28774572472.0,
+      "change_pct": 133.0,
+      "turnover": 303.0
+    },
+    {
+      "name": "磷肥及磷化工",
+      "volume": 2433661399.0,
+      "change_pct": 132.0,
+      "turnover": 150.0
+    }
+  ],
+  "market": {},
+  "summary": {
+    "date": "2026-12-15",
+    "total_zt": 40,
+    "key_points": [
+      "🔥 涨停股集中板块：半导体(5只)、房地产开发(3只)、汽车零部件(3只)、电机Ⅱ(3只)、电力设备(2只)",
+      "💰 主力资金流入前三：半导体(43.2亿)、电子(29.9亿)、通信网络设备及器件(22.5亿)",
+      "🎯 概念板块涨幅前三：高带宽内存(+249.00%)、中芯概念(+166.00%)、百元股(+162.00%)"
+    ]
+  }
+}
